@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en" data-tone="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abdul Mueed | MERN Stack Developer &amp; Full-Stack Web Developer</title>
+<meta name="description" content="Abdul Mueed is a MERN Stack Developer working with MongoDB, Express.js, React.js and Node.js. Explore Mahal, an interactive 3D palace website in black and gold.">
+<meta name="keywords" content="Abdul Mueed, MERN Stack Developer, Full-Stack Web Developer, MongoDB, Express.js, React.js, Node.js">
+<meta name="author" content="Abdul Mueed">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b0a09">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Abdul Mueed">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Abdul Mueed | MERN Stack Developer &amp; Full-Stack Web Developer">
+<meta property="og:description" content="Abdul Mueed is a MERN Stack Developer working with MongoDB, Express.js, React.js and Node.js. Explore Mahal, an interactive 3D palace website in black and gold.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Abdul Mueed | MERN Stack Developer &amp; Full-Stack Web Developer">
+<meta name="twitter:description" content="Abdul Mueed is a MERN Stack Developer working with MongoDB, Express.js, React.js and Node.js. Explore Mahal, an interactive 3D palace website in black and gold.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="/site.webmanifest">
+</head>
+<body>
+<a class="skip" href="#build">Skip the animation</a>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="load" aria-hidden="true"><span>Mahal</span><b><i></i></b></div>
+
+<header class="top">
+  <a class="mark" href="#top" aria-label="Mahal, back to the start"><svg viewBox="0 0 44 44" aria-hidden="true"><path class="m1" d="M22 1.500v6"/><path class="m2" d="M22 7.500c1 3.500 9.500 6 9.500 12.500 0 2.200-1 3.800-2 5h-15c-1-1.200-2-2.800-2-5 0-6.500 8.500-9 9.500-12.500Z"/><path class="m3" d="M6 42.500V28.500h32v14M17 42.500v-6.200c0-2.600 3.600-3.400 5-5.600 1.400 2.200 5 3 5 5.600v6.200M2 42.500h40"/></svg><span>Mahal</span></a>
+  <nav class="links" aria-label="Parts of the palace"><i class="glide" aria-hidden="true"></i><a href="#ground" data-to="ground">Ground</a><a href="#walls" data-to="walls">Walls</a><a href="#dome" data-to="dome">Dome</a><a href="#inlay" data-to="inlay">Craft</a><a href="#hall" data-to="hall">Inside</a><a href="#build" data-to="build">Stones</a></nav>
+  <div class="top-acts"><a class="btn small" href="#visit">Write to us</a><button class="menu-open" type="button" aria-haspopup="dialog"><i></i><i></i><span class="vh">Menu</span></button></div>
+</header>
+
+<dialog id="menu" aria-label="Menu">
+  <button class="menu-close" type="button"><i></i><i></i><span class="vh">Close menu</span></button>
+  <nav aria-label="All sections"><a href="#ground">Ground</a><a href="#walls">Walls</a><a href="#dome">Dome</a><a href="#inlay">Inlay</a><a href="#jali">Jali</a><a href="#rooms">Rooms</a><a href="#hall">Step inside</a><a href="#sheesh">Hall of mirrors</a><a href="#night">Night</a><a href="#cars">Cars</a><a href="#build">Stones</a><a href="#gallery">Gallery</a><a href="#sizes">Sizes</a><a href="#questions">Questions</a><a href="#visit">Write to us</a></nav>
+</dialog>
+
+<main id="top">
+  <section class="beat first" id="hero" data-pose="hero" data-room="night">
+    <div class="pad" aria-hidden="true"></div>
+    <div class="copy">
+      <div class="say"><h1 class="vh">Mahal</h1><p class="lead" data-split>Black stone, gold&nbsp;light</p><div class="acts"><a class="btn" href="#ground">Build the palace</a><a class="btn ghost" href="#hall">Step inside</a></div></div>
+      <div class="side"><button class="btn ghost" type="button" data-fly>Fly in again</button><label class="mood"><span>Night</span><input type="checkbox" role="switch" data-mood aria-label="Show the palace at sunset"><span>Sunset</span></label></div>
+    </div>
+  </section>
+  <section class="beat longer" id="ground" data-pose="ground" data-room="dusk">
+    <div class="copy"><div class="say"><h2 data-split>It stands on&nbsp;wells</h2><p>Thirty brick wells packed with stone carry the weight. Rubble, lime, brick and a marble floor go on top.</p></div><dl class="specs"><div><dt>Brick wells</dt><dd>30</dd></div><div><dt>Layers above</dt><dd>4</dd></div><div><dt>Depth</dt><dd>3.6 m</dd></div></dl></div>
+  </section>
+  <section class="beat longer" id="walls" data-pose="walls" data-room="dusk">
+    <div class="copy"><div class="say"><h2 data-split>Black marble, veined with&nbsp;gold</h2><p>Two plinths come first. Then the walls grow course by course, with four great portals between them.</p></div><dl class="specs"><div><dt>Portals</dt><dd>4</dd></div><div><dt>Arched niches</dt><dd>24</dd></div><div><dt>Wall height</dt><dd>11 m</dd></div></dl></div>
+  </section>
+  <section class="beat longest" id="dome" data-pose="dome" data-room="late">
+    <div class="copy"><div class="say"><h2 data-split>The dome closes like a&nbsp;flower</h2><p>Twenty-four marble shells lean in and meet at the top. Last of all, the gold finial comes down.</p></div><dl class="specs"><div><dt>Marble shells</dt><dd>24</dd></div><div><dt>Towers</dt><dd>4</dd></div><div><dt>Height</dt><dd>33 m</dd></div></dl></div>
+  </section>
+  <section class="beat longer" id="inlay" data-pose="wall" data-room="onyx">
+    <div class="copy"><div class="say"><h2 data-split>Flowers cut from&nbsp;stone</h2><p>Every petal is a sliver of coloured stone set into the marble. Behind it are brick, lime and a painted room.</p></div><dl class="specs"><div><dt>Layers</dt><dd>5</dd></div><div><dt>Wall, front to back</dt><dd>74 cm</dd></div></dl></div>
+  </section>
+  <section class="beat longer" id="jali" data-pose="window" data-room="ember" data-nav="inlay">
+    <div class="copy"><div class="say"><h2 data-split>A window made of&nbsp;stars</h2><p>The jali lets the breeze in and breaks the light into small pieces. Coloured glass does the rest.</p></div><dl class="specs"><div><dt>Parts</dt><dd>6</dd></div><div><dt>Opening</dt><dd>3.5 m tall</dd></div></dl></div>
+  </section>
+  <section class="beat longer" id="rooms" data-pose="rooms" data-room="dusk">
+    <div class="copy"><div class="say"><h2 data-split>Lift off the&nbsp;roof</h2><p>Seven rooms around one dome. The salon and bedchamber lie to the left, the bath and the hall of mirrors to the right.</p></div><dl class="specs"><div><dt>Rooms</dt><dd>7</dd></div><div><dt>Floor area</dt><dd>480 m&sup2;</dd></div></dl></div>
+  </section>
+  <section class="beat longer" id="room" data-pose="room" data-room="jade" data-nav="rooms">
+    <div class="copy"><div class="say"><h2 data-split>Furnish the&nbsp;salon</h2><p>A silk rug first, then sofas, armchairs, a carved table and the clock by the door.</p></div><dl class="specs"><div><dt>Size</dt><dd>6.7 &times; 10.4 m</dd></div><div><dt>Ceiling</dt><dd>5.6 m high</dd></div></dl></div>
+  </section>
+  <section class="beat tour" id="hall" data-pose="hall" data-room="indoors" data-nav="hall">
+    <div class="copy"><div class="say"><h2 data-split>Enter under the&nbsp;arch</h2><p>The hall of audience: black walls, gold flowers, and one scalloped arch behind another.</p></div></div>
+  </section>
+  <section class="beat tour" id="chamber" data-pose="chamber" data-room="indoors" data-nav="hall">
+    <div class="copy"><div class="say"><h2 data-split>Now look&nbsp;up</h2><p>The painted dome opens above a lotus fountain. Light falls in through sixteen small windows.</p></div></div>
+  </section>
+  <section class="beat tour" id="salon" data-pose="salon" data-room="indoors" data-nav="hall">
+    <div class="copy"><div class="say"><h2 data-split>Sit by the&nbsp;fire</h2><p>Black damask, gilt frames and a marble fireplace that is always lit.</p></div></div>
+  </section>
+  <section class="beat tour" id="bed" data-pose="bed" data-room="indoors" data-nav="hall">
+    <div class="copy"><div class="say"><h2 data-split>A bed under&nbsp;velvet</h2><p>Carved posts, a canopy, and candles on both sides.</p></div></div>
+  </section>
+  <section class="beat tour" id="bath" data-pose="bath" data-room="indoors" data-nav="hall">
+    <div class="copy"><div class="say"><h2 data-split>Water and&nbsp;marble</h2><p>A sunken pool behind three painted arches, with roses floating on it.</p></div></div>
+  </section>
+  <section class="beat tour" id="sheesh" data-pose="sheesh" data-room="sheesh" data-nav="hall">
+    <div class="copy"><div class="say"><h2 data-split>The hall of&nbsp;mirrors</h2><p>Thousands of small mirrors in gold. One candle is enough to light them all.</p></div></div>
+  </section>
+  <section class="beat tour" id="terrace" data-pose="terrace" data-room="late" data-nav="hall">
+    <div class="copy"><div class="say"><h2 data-split>Out to the&nbsp;garden</h2><p>Through the last arch, on to the terrace, with the long pool below.</p></div></div>
+  </section>
+  <section class="beat longer" id="night" data-pose="night" data-room="night">
+    <div class="copy"><div class="say"><h2 data-split>The lamps are&nbsp;lit</h2><p>The moon comes up and the windows wake, one after another. The pool shows it all a second time.</p></div></div>
+  </section>
+  <section class="beat longer" id="cars" data-pose="cars" data-room="night">
+    <div class="copy"><div class="say"><h2 data-split>Four at the&nbsp;gate</h2><p>A black S-Class, a crimson M8, a pearl M3 and an SLS in gold. They roll in beside the pool with their lights on, while a Bell 429 holds over the water.</p><p class="car-name" id="car-name" aria-hidden="true"></p></div></div>
+  </section>
+  <section class="beat long" id="apart-all" data-pose="apart" data-room="dusk">
+    <div class="copy"><div class="say"><h2 data-split>Everything, in&nbsp;the&nbsp;air</h2><p>Portals, corners, towers and dome, all at once. Keep going and it builds itself again.</p></div></div>
+  </section>
+  <section class="beat long" id="whole" data-pose="whole" data-room="night">
+    <div class="copy"><div class="say"><h2 data-split>And back together</h2><p>Thirty-two metres from side to side, and a little taller than it is wide.</p></div></div>
+  </section>
+  <section class="beat last" id="build" data-pose="yours" data-room="night">
+    <div class="pad" aria-hidden="true"></div>
+    <div class="copy panel"><div class="say">
+      <h2 data-split>Change the&nbsp;stone</h2>
+      <fieldset><legend>Stone: <span id="paint-name" aria-live="polite">Black diamond</span></legend><div class="paints"></div></fieldset>
+      <fieldset class="views"><legend>Look at</legend><div><label><input type="radio" name="view" value="house" checked><span>Palace</span></label><label><input type="radio" name="view" value="wall"><span>Wall</span></label><label><input type="radio" name="view" value="window"><span>Jali</span></label><label><input type="radio" name="view" value="room"><span>Salon</span></label></div></fieldset>
+      <label for="apart"><span>Take apart</span><output id="apart-out" for="apart">Whole</output></label>
+      <input id="apart" type="range" min="0" max="100" value="0">
+      <label class="switch" for="lights"><span>See it at sunset</span><input id="lights" type="checkbox" role="switch" data-mood></label>
+      <a class="btn" href="#visit">Write about this one</a>
+    </div></div>
+  </section>
+
+  <div class="sheet">
+    <section id="gallery" class="gallery">
+      <div class="strip"><h2 class="wide">Rooms worth a second&nbsp;look</h2><div class="rail">
+        <figure class="big"><img src="/stills/palace.webp" width="1400" height="900" decoding="async" fetchpriority="low" alt="The black marble palace at night, trimmed in gold, with its dome, four towers and cars parked beside a long pool"><figcaption>From the garden gate</figcaption></figure>
+        <figure><img src="/stills/hall.webp" width="1000" height="900" decoding="async" fetchpriority="low" alt="A black hall covered in gold flowers, with scalloped arches"><figcaption>The hall of audience</figcaption></figure>
+        <figure class="big"><img src="/stills/salon.webp" width="1400" height="900" decoding="async" fetchpriority="low" alt="A salon with black and gold damask walls, gilt sofas, a chandelier and a lit marble fireplace"><figcaption>The salon</figcaption></figure>
+        <figure><img src="/stills/sheesh.webp" width="1000" height="900" decoding="async" fetchpriority="low" alt="A vaulted room covered in small mirrors and gold, with a dark velvet divan"><figcaption>The hall of mirrors</figcaption></figure>
+        <figure class="big"><img src="/stills/cars.webp" width="1400" height="900" decoding="async" fetchpriority="low" alt="A pearl BMW M3 with its headlights on beside the pool, a crimson BMW M8 behind it"><figcaption>Beside the pool</figcaption></figure>
+        <figure><img src="/stills/bath.webp" width="1000" height="900" decoding="async" fetchpriority="low" alt="A sunken pool with floating roses between marble columns and tall brass candles"><figcaption>The bath</figcaption></figure>
+      </div></div>
+    </section>
+
+    <section id="made" class="story">
+      <h2 class="wide" data-in>Counted, not&nbsp;guessed</h2>
+      <p class="lead" data-in>These numbers come from the model you just walked through.</p>
+      <ol>
+        <li><b data-n="30">30</b><p>Brick wells under the floor, each packed with stone, so the marble never settles.</p></li>
+        <li><b data-n="24">24</b><p>Curved marble shells in the great dome, twelve below and twelve above.</p></li>
+        <li><b data-n="7">7</b><p>Rooms, each with its own walls, floor, ceiling and light.</p></li>
+      </ol>
+    </section>
+
+    <section id="sizes" class="sizes">
+      <div class="sizes-body">
+        <div><h2 class="wide" data-in>How large is a&nbsp;palace?</h2><p data-in>Real measurements of the palace on this page, portals included.</p></div>
+        <table data-in><caption class="vh">Sizes of the palace</caption><tbody>
+          <tr><th scope="row">Width</th><td>32 m</td></tr><tr><th scope="row">Depth</th><td>29 m</td></tr><tr><th scope="row">Height, garden to finial</th><td>33 m</td></tr><tr><th scope="row">Inside the dome</th><td>15.8 m high</td></tr><tr><th scope="row">Seven rooms together</th><td>480 m&sup2;</td></tr><tr><th scope="row">Garden pool</th><td>60 &times; 7 m</td></tr>
+        </tbody></table>
+      </div>
+    </section>
+
+    <section id="questions" class="faq">
+      <h2 class="wide" data-in>Fair questions</h2>
+      <div data-in>
+        <details name="faq"><summary>Does this palace exist?</summary><p>No. It is a new design that exists only on this page. It borrows from Mughal and Rajasthani palaces: the dome, the cusped arches, the mirror rooms and the stone flowers.</p></details>
+        <details name="faq"><summary>Is it a video?</summary><p>No. Your own device draws the palace while you scroll, so you can turn it, change its stone and take it apart.</p></details>
+        <details name="faq"><summary>Where do the cars and furniture come from?</summary><p>The sofas, chandeliers, clock and vases are free scanned and hand-made models from Poly Haven, a public library of 3D objects. The cars are “Mercedes S-class” by sipanbareyan, “BMW M8 2018” by SergioRafaelH, “BMW E36 M3” by Bexxie and “2012 Mercedes Benz SLS AMG Roadster” by the_86_guy, and the helicopter is “Bell 429 Helicopter” by davidre, all shared on Sketchfab under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>, recoloured and simplified here. This site is not connected to Mercedes-Benz, BMW or Bell.</p></details>
+        <details name="faq"><summary>Were palaces really built on wells?</summary><p>Yes. Near rivers, builders sank brick wells and filled them with stone. The Taj Mahal is the best known example.</p></details>
+      </div>
+    </section>
+
+    <section id="developer" class="sizes">
+      <div class="sizes-body">
+        <div><h2 class="wide" data-in>Abdul&nbsp;Mueed</h2><p data-in>MERN Stack Developer, and the designer and developer of this website. Specializing in full-stack web development with MongoDB, Express.js, React.js and Node.js.</p><p data-in><a href="https://github.com/umerabdul5544" rel="me">Abdul Mueed on GitHub</a></p></div>
+        <table data-in><caption class="vh">What Abdul Mueed works with</caption><tbody>
+          <tr><th scope="row">Database</th><td>MongoDB</td></tr><tr><th scope="row">Server</th><td>Node.js, Express.js</td></tr><tr><th scope="row">Interface</th><td>React.js, JavaScript</td></tr><tr><th scope="row">Pages</th><td>HTML5, CSS3</td></tr><tr><th scope="row">Connections</th><td>REST APIs</td></tr><tr><th scope="row">Code history</th><td>Git, GitHub</td></tr>
+        </tbody></table>
+      </div>
+    </section>
+
+    <section id="visit" class="book">
+      <div class="book-head"><h2 class="wide">Tell us about&nbsp;yours</h2><p class="lead">A house, a hall or a whole palace. Leave a name and a way to reach you.</p></div>
+      <form id="booking" novalidate>
+        <div class="field"><label for="b-name">Name</label><input id="b-name" name="name" autocomplete="name" required aria-describedby="b-name-error"><p id="b-name-error" class="error"></p></div>
+        <div class="field"><label for="b-contact">Phone or email</label><input id="b-contact" name="contact" required aria-describedby="b-contact-error"><p id="b-contact-error" class="error"></p></div>
+        <div class="field half"><label for="b-plot">Plot size (optional)</label><input id="b-plot" name="plot" maxlength="60"></div>
+        <div class="field half"><label for="b-paint">Stone</label><select id="b-paint" name="stone"></select></div>
+        <button class="btn" type="submit">Send my request</button>
+        <p id="booking-status" role="status"></p>
+      </form>
+    </section>
+
+    <footer>
+      <nav aria-label="Footer"><a href="#top">Build it again</a><a href="#build">Choose a stone</a><a href="#sizes">Sizes</a><a href="#questions">Questions</a><a href="#developer">Developer</a></nav>
+      <p>Mahal is a concept palace. It is not for sale and does not stand by any river.</p>
+    </footer>
+  </div>
+</main>
+
+<p class="credit"><span>Designed and developed by <b>Abdul Mueed</b></span></p>
+<div class="ring-ui"><button class="turn" type="button" data-d="-1" aria-label="Turn the palace left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 6 8.500 12l6 6"/></svg></button><button class="turn" type="button" data-d="1" aria-label="Turn the palace right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.500 6 6 6-6 6"/></svg></button></div>
+<div class="tags" data-g="ground" data-w="0.4" aria-hidden="true"><b data-tag="f_floor" data-at="-9,.12,13" data-side="l" data-m><i></i><span>Black marble floor</span></b><b data-tag="f_brick" data-at="-13,.1,9" data-side="l" data-m><i></i><span>Brick bed</span></b><b data-tag="f_lime" data-at="-14.4,.2,4" data-side="l" data-m><i></i><span>Lime concrete</span></b><b data-tag="f_rubble" data-at="13.6,.3,8" data-side="r" data-m><i></i><span>River stone</span></b><b data-tag="f_wells" data-at="13.4,-1.5,10.6" data-side="r" data-m><i></i><span>Brick wells</span></b></div>
+<div class="tags" data-g="dome" data-w="0.4" aria-hidden="true"><b data-tag="finial" data-at="0,28,0" data-side="r" data-m><i></i><span>Gold finial</span></b><b data-tag="gb2" data-at="5,21.6,3" data-side="r" data-m><i></i><span>Great dome</span></b><b data-tag="k0" data-at="9.4,16,8" data-side="r" data-m><i></i><span>Chhatri</span></b><b data-tag="t13" data-at="21,17,18.5" data-side="r" data-m><i></i><span>Minaret</span></b><b data-tag="p0" data-at="-4.6,12,14.3" data-side="l" data-m><i></i><span>Portal</span></b><b data-tag="c1" data-at="-8,8.6,12" data-side="l" data-m><i></i><span>Arched niche</span></b><b data-tag="pl_white" data-at="-20,-1.4,22.5" data-side="l" data-m><i></i><span>Marble plinth</span></b><b data-tag="pl_red" data-at="-30,-3.6,29" data-side="l"><i></i><span>Granite base</span></b></div>
+<div class="tags" data-g="wall" data-w="0.37" aria-hidden="true"><b data-tag="w_flower" data-at="-.3,2.5,.03" data-side="l" data-m><i></i><span>Stone flowers</span></b><b data-tag="w_marble" data-at="-1.5,1.2,0" data-side="l" data-m><i></i><span>Black marble</span></b><b data-tag="w_brick" data-at="1.5,3.4,.2" data-side="r" data-m><i></i><span>Brick core</span></b><b data-tag="w_lime" data-at="1.5,2.2,0" data-side="r" data-m><i></i><span>Lime plaster</span></b><b data-tag="w_paint" data-at="1.5,1.2,0" data-side="r" data-m><i></i><span>Painted room wall</span></b></div>
+<div class="tags" data-g="window" data-w="0.37" aria-hidden="true"><b data-tag="g_trim" data-at="-1.4,4.7,0" data-side="l" data-m><i></i><span>Inlaid border</span></b><b data-tag="g_frame" data-at="-1.4,2.4,.1" data-side="l" data-m><i></i><span>Marble frame</span></b><b data-tag="g_jali" data-at="-.6,3.2,0" data-side="l" data-m><i></i><span>Star lattice</span></b><b data-tag="g_glass" data-at=".7,3.2,0" data-side="r" data-m><i></i><span>Coloured glass</span></b><b data-tag="g_inner" data-at="1.4,4.4,0" data-side="r" data-m><i></i><span>Gilt surround</span></b><b data-tag="g_cloth" data-at="1.4,1.8,0" data-side="r" data-m><i></i><span>Velvet curtain</span></b></div>
+<div class="tags" data-g="rooms" data-w="0.4" aria-hidden="true"><b data-tag="h_all" data-at="0,3,9.6" data-side="l" data-m><i></i><span>Hall of audience</span></b><b data-tag="s_all" data-at="-10,1.6,7" data-side="l" data-m><i></i><span>Salon</span></b><b data-tag="b_bed" data-at="-10.4,2.6,-6" data-side="l" data-m><i></i><span>Bedchamber</span></b><b data-tag="o_foun" data-at="0,1.4,0" data-side="r" data-m><i></i><span>Dome chamber</span></b><b data-tag="w_all" data-at="8.6,0,-7.4" data-side="r" data-m><i></i><span>Bath</span></b><b data-tag="m_deco" data-at="10.4,.6,5.4" data-side="r" data-m><i></i><span>Hall of mirrors</span></b></div>
+<div class="tags" data-g="room" data-w="0.4" aria-hidden="true"><b data-tag="s_fire" data-at="-5.6,2.6,7" data-side="r" data-m><i></i><span>Marble fireplace</span></b><b data-tag="s_sofa" data-at="-11.1,1,6.7" data-side="l" data-m><i></i><span>Carved sofa</span></b><b data-tag="s_rug" data-at="-10.4,0,4" data-side="l" data-m><i></i><span>Silk rug</span></b><b data-tag="s_deco" data-at="-6.35,2.2,.5" data-side="r" data-m><i></i><span>Long-case clock</span></b><b data-tag="s_table" data-at="-8.6,.6,6.8" data-side="r" data-m><i></i><span>Tea table</span></b><b data-tag="s_chair" data-at="-9.5,1.1,4.1" data-side="l" data-m><i></i><span>Armchairs</span></b></div>
+<div class="tags" data-g="t1" data-w="0.42" aria-hidden="true"><b data-tag="o_all" data-at="-1.6,3,-4.88" data-side="l" data-m><i></i><span>Scalloped arch</span></b><b data-tag="r_all" data-at="-3.76,3.4,-4.9" data-side="l" data-m><i></i><span>Painted niche</span></b><b data-tag="h_all" data-at="3.3,2.9,5.4" data-side="r" data-m><i></i><span>Gold flower work</span></b><b data-tag="o_foun" data-at="0,1.3,.4" data-side="r" data-m><i></i><span>Lotus fountain</span></b></div>
+<div class="tags" data-g="t2" data-w="0.42" aria-hidden="true"><b data-tag="o_dome" data-at="-1.86,10.02,-4.43" data-side="l" data-m><i></i><span>Sixteen windows</span></b><b data-tag="o_all" data-at="-3.8,6.6,-4.9" data-side="l" data-m><i></i><span>Painted niche</span></b><b data-tag="o_dome" data-at=".67,6.57,.1" data-side="r" data-m><i></i><span>Great chandelier</span></b><b data-tag="o_all" data-at="4.41,8.08,-4.89" data-side="r" data-m><i></i><span>Gilt cornice</span></b></div>
+<div class="tags" data-g="t3" data-w="0.42" aria-hidden="true"><b data-tag="s_all" data-at="-8.18,2.11,10.89" data-side="l" data-m><i></i><span>Star lattice</span></b><b data-tag="s_love" data-at="-8.03,.64,9.81" data-side="l" data-m><i></i><span>Carved sofa</span></b><b data-tag="s_deco" data-at="-11.98,2.79,5.21" data-side="r" data-m><i></i><span>Gilt picture</span></b><b data-tag="s_table" data-at="-9.02,.5,6.38" data-side="r" data-m><i></i><span>Tea table</span></b></div>
+<div class="tags" data-g="t4" data-w="0.42" aria-hidden="true"><b data-tag="b_bed" data-at="-11.89,2.09,-5.49" data-side="l" data-m><i></i><span>Velvet drapes</span></b><b data-tag="b_bed" data-at="-10.97,1.12,-5.33" data-side="l" data-m><i></i><span>Silk pillows</span></b><b data-tag="b_all" data-at="-8.1,1.87,-10.92" data-side="r" data-m><i></i><span>Garden window</span></b><b data-tag="b_all" data-at="-8.07,.02,-7.04" data-side="r" data-m><i></i><span>Silk rug</span></b></div>
+<div class="tags" data-g="t5" data-w="0.42" aria-hidden="true"><b data-tag="w_arch" data-at="7.39,1.5,-4.4" data-side="l" data-m><i></i><span>Gilded column</span></b><b data-tag="w_deco" data-at="7.73,-.09,-7.69" data-side="l" data-m><i></i><span>Floating lamps</span></b><b data-tag="w_deco" data-at="10.95,.78,-10" data-side="r" data-m><i></i><span>Brass candles</span></b><b data-tag="w_all" data-at="9.39,-.15,-6.36" data-side="r" data-m><i></i><span>Sunken pool</span></b></div>
+<div class="tags" data-g="t6" data-w="0.42" aria-hidden="true"><b data-tag="m_all" data-at="11.19,2.32,10.6" data-side="l" data-m><i></i><span>Mirror mosaic</span></b><b data-tag="m_deco" data-at="10.55,.48,6.6" data-side="l" data-m><i></i><span>Silk bolster</span></b><b data-tag="m_all" data-at="8.1,1.9,10.6" data-side="r" data-m><i></i><span>Terrace door</span></b><b data-tag="m_deco" data-at="6.21,.3,6.94" data-side="r" data-m><i></i><span>Velvet divan</span></b></div>
+<div class="dims" aria-hidden="true"><i data-dim data-a="-15.9,-2.2,23.5" data-b="15.9,-2.2,23.5"></i><i data-dim data-a="29,-4.2,0" data-b="29,29.3,0"></i></div>
+<noscript><style>#stage,.tags,.dims,.ring-ui,.load,body::before{display:none}html .beat .copy>*{visibility:visible!important}</style></noscript>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
