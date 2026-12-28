@@ -26,7 +26,7 @@ export function seo(env) {
     '@context': 'https://schema.org',
     '@graph': [
       { '@type': 'Person', '@id': site + '#person', ...PERSON, ...(site && { url: site }) },
-      { '@type': 'WebSite', '@id': site + '#website', name: PERSON.name, alternateName: 'Mahal', description, inLanguage: 'en', ...(site && { url: site, image: site + SHARE.file }), author: { '@id': site + '#person' }, publisher: { '@id': site + '#person' } },
+      { '@type': 'WebSite', '@id': site + '#website', name: 'Nestora 3D', alternateName: ['Mahal', PERSON.name], description, inLanguage: 'en', ...(site && { url: site, image: site + SHARE.file }), author: { '@id': site + '#person' }, creator: { '@id': site + '#person' }, publisher: { '@id': site + '#person' } },
     ],
   });
   return {

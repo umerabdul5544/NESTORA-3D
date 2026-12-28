@@ -1,4 +1,7 @@
-# Mahal
+# Nestora 3D: Mahal
+
+Designed and built by Abdul Mueed, MERN Stack Developer.
+Live: https://umerabdul5544.github.io/NESTORA-3D/
 
 A scroll-driven 3D website about one palace in black marble and gold, by the sea. It opens with a flight from the night sky
 over a small lit town, down to the palace and the four cars beside its pool, where a helicopter later hovers over the water. Then scrolling sinks the brick wells, lays the black marble floor, grows the walls,
