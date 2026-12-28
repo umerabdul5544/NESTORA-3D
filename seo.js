@@ -42,7 +42,7 @@ export function seo(env) {
           { tag: 'script', attrs: { type: 'application/ld+json' }, children: JSON.stringify(graph(description)).replace(/</g, '\\u003c'), injectTo: 'head' },
         ];
         if (site) tags.push({ tag: 'link', attrs: { rel: 'canonical', href: site }, injectTo: 'head' }, meta({ property: 'og:url', content: site }));
-        if (token) tags.push(meta({ name: 'google-site-verification', content: token }));
+        if (token && !html.includes('google-site-verification')) tags.push(meta({ name: 'google-site-verification', content: token }));
         return tags;
       },
     },
