@@ -79,5 +79,5 @@ Libraries: three.js, Lenis, Motion and meshoptimizer, all MIT.
 ## Search engines
 
 `seo.js` adds the canonical link, share picture and structured data, and writes `robots.txt` and `sitemap.xml` into
-`dist/` on every build. Before publishing, set `VITE_SITE_URL` to the public address (on Vercel this is automatic), and
+`dist/` on every build. The public address is `VITE_SITE_URL` in `.env.production`; the copy on Vercel names the same one. Set
 `VITE_GOOGLE_SITE_VERIFICATION` once Google Search Console gives a code. Title, description and all text are in `index.html`.
