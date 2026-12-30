@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://umerabdul5544.github.io/NESTORA-3D/sitemap.xml
+Sitemap: https://nestora-3-d.vercel.app/sitemap.xml

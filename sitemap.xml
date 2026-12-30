@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://umerabdul5544.github.io/NESTORA-3D/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <image:image><image:loc>https://umerabdul5544.github.io/NESTORA-3D/poster.jpg</image:loc></image:image>
-    <image:image><image:loc>https://umerabdul5544.github.io/NESTORA-3D/stills/bath.webp</image:loc></image:image>
-    <image:image><image:loc>https://umerabdul5544.github.io/NESTORA-3D/stills/cars.webp</image:loc></image:image>
-    <image:image><image:loc>https://umerabdul5544.github.io/NESTORA-3D/stills/hall.webp</image:loc></image:image>
-    <image:image><image:loc>https://umerabdul5544.github.io/NESTORA-3D/stills/palace.webp</image:loc></image:image>
-    <image:image><image:loc>https://umerabdul5544.github.io/NESTORA-3D/stills/salon.webp</image:loc></image:image>
-    <image:image><image:loc>https://umerabdul5544.github.io/NESTORA-3D/stills/sheesh.webp</image:loc></image:image>
+    <loc>https://nestora-3-d.vercel.app/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://nestora-3-d.vercel.app/poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://nestora-3-d.vercel.app/stills/bath.webp</image:loc></image:image>
+    <image:image><image:loc>https://nestora-3-d.vercel.app/stills/cars.webp</image:loc></image:image>
+    <image:image><image:loc>https://nestora-3-d.vercel.app/stills/hall.webp</image:loc></image:image>
+    <image:image><image:loc>https://nestora-3-d.vercel.app/stills/palace.webp</image:loc></image:image>
+    <image:image><image:loc>https://nestora-3-d.vercel.app/stills/salon.webp</image:loc></image:image>
+    <image:image><image:loc>https://nestora-3-d.vercel.app/stills/sheesh.webp</image:loc></image:image>
   </url>
 </urlset>
