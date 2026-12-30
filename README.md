@@ -1,7 +1,7 @@
 # Nestora 3D: Mahal
 
 Designed and built by Abdul Mueed, MERN Stack Developer.
-Live: https://umerabdul5544.github.io/NESTORA-3D/
+Live: https://nestora-3-d.vercel.app/
 
 A scroll-driven 3D website about one palace in black marble and gold, by the sea. It opens with a flight from the night sky
 over a small lit town, down to the palace and the four cars beside its pool, where a helicopter later hovers over the water. Then scrolling sinks the brick wells, lays the black marble floor, grows the walls,
@@ -82,5 +82,5 @@ Libraries: three.js, Lenis, Motion and meshoptimizer, all MIT.
 ## Search engines
 
 `seo.js` adds the canonical link, share picture and structured data, and writes `robots.txt` and `sitemap.xml` into
-`dist/` on every build. The public address is `VITE_SITE_URL` in `.env.production`; the copy on Vercel names the same one. Set
+`dist/` on every build. The public address is `VITE_SITE_URL` in `.env.production`; the copy on GitHub Pages names the same one. Set
 `VITE_GOOGLE_SITE_VERIFICATION` once Google Search Console gives a code. Title, description and all text are in `index.html`.
